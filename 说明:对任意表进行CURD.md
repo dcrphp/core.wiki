@@ -17,3 +17,6 @@ array( 'url' => '/admin/tools/table-edit-list-view/zq_user_mobile', 'title' => '
 
 ## 案例3:  
 1、已经有现成的表，请在[系统配置->单表管理->自动生成]里填写表的相关信息自动生成，然后再编辑相关的配置  
+
+附:  
+数据类型:支持的类型有:string(单文本),text(多行文本),select,radio,checkbox
