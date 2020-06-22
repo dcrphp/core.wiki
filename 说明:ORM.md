@@ -3,4 +3,4 @@
 
 通过数据库生成entity(下面的app\Model\Entity为你配置的config.entity_dir):  
 vendor\bin\doctrine orm:convert-mapping annotation . --from-database --force --namespace=app\Model\Entity\    
-vendor\bin\doctrine orm:generate-entities app\Model\Entity  
+vendor\bin\doctrine orm:generate-entities . --no-backup    
