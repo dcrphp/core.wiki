@@ -46,48 +46,47 @@
 
 3、弹出输入框:  
 ```
-        layer.open({
-            id:1,
-            type: 1,
-            title:'请输入问题',
-            style: 'width:80%;height:auto;',
-            content: "<div style='display:flex;justify-content:center;'><textarea id='area' style='width:100%;height:135px;'></textarea></div>",
-            btn:['保存','取消'],
-            yes:function (index,layero) {
-                //获取输入框里面的值
-                var closeContent = top.$("#area").val() || $("#area").val();
-                if(closeContent){
-                    console.log(closeContent);
-                }
-                layer.close(index);
-                // 在这里提交数据
-            },
-            no:function (index,layero) {
-                layer.close(index);
-            }
-        });
+　　layer.open({
+　　　　id:1,
+　　　　type: 1,
+　　　　title:'请输入问题',
+　　　　style: 'width:80%;height:auto;',
+　　　　content: "<div style='display:flex;justify-content:center;'><textarea id='area' style='width:100%;height:135px;'></textarea></div>",
+　　　　btn:['保存','取消'],
+　　　　yes:function (index,layero) {　　　　　　
+　　　　　　var closeContent = top.$("#area").val() || $("#area").val();
+　　　　　　if(closeContent){
+　　　　　　　　console.log(closeContent);
+　　　　　　}
+　　　　　　layer.close(index);
+　　　　　　// 在这里提交数据
+　　　　},
+　　　　no:function (index,layero) {
+　　　　　　layer.close(index);
+　　　　}
+　　});
 ```
 4、确认后操作:  
 ```
-        layer.confirm('确定要安装吗？', function (index) {
-            $.ajax({
-                type: 'POST',
-                url: '/admin/tools/plugin-install-ajax',
-                dataType: 'json',
-                data: "name=" + name + "&source=" + source,
-                success: function (result) {
-                    if( result.ack )
-                    {
-                        window.location='/admin/tools/plugins-installed-view';
-                    }else{
-                        layer.msg('安装失败!' . result.msg, {icon: 2, time: 1000});
-                    }
-                },
-                error: function (data) {
-                    //layer.alert(data.msg, {icon: 2});
-                },
-            });
-        });
+　　layer.confirm('确定要安装吗？', function (index) {
+　　　　$.ajax({
+　　　　　　type: 'POST',
+　　　　　　url: '/admin/tools/plugin-install-ajax',
+　　　　　　dataType: 'json',
+　　　　　　data: "name=" + name + "&source=" + source,
+　　　　　　success: function (result) {
+　　　　　　　　if( result.ack )
+　　　　　　　　{
+　　　　　　　　　　window.location='/admin/tools/plugins-installed-view';
+　　　　　　　　}else{
+　　　　　　　　　　layer.msg('安装失败!' . result.msg, {icon: 2, time: 1000});
+　　　　　　　　}
+　　　　　　},
+　　　　　　error: function (data) {
+　　　　　　　　//layer.alert(data.msg, {icon: 2});
+　　　　　　},
+　　　　});
+　　});
 ```
 5、ajax提交:
 ajax(url, data, method, success_callback, failed_callback, error_callback)  
@@ -95,14 +94,14 @@ ajax(url, data, method, success_callback, failed_callback, error_callback)
 
 案例:  
 ```
-           ajax('/admin/user/start-ajax',"id=" + id,'POST',
-                function(result){
-                    $(obj).parents("tr").find(".td-manage").prepend('<a style=\'text-decoration:none\' onClick="user_stop(this,' + id + ')" href="javascript:;" title="停用"><i class="Hui-iconfont">&#xe631;</i></a>');
-                    $(obj).parents("tr").find(".td-status").html('<span class="label label-success radius">已启用</span>');
-                    $(obj).remove();
-                    layer.msg('已启用!', {icon: 6, time: 1000});
-                }
-            )
+　　ajax('/admin/user/start-ajax',"id=" + id,'POST',
+　　　　function(result){
+　　　　　　$(obj).parents("tr").find(".td-manage").prepend('<a style=\'text-decoration:none\' onClick="user_stop(this,' + id + ')" href="javascript:;" title="停用"><i class="Hui-iconfont">&#xe631;</i></a>');
+　　　　　　$(obj).parents("tr").find(".td-status").html('<span class="label label-success radius">已启用</span>');
+　　　　　　$(obj).remove();
+　　　　　　layer.msg('已启用!', {icon: 6, time: 1000});
+　　　　}
+　　)
 ```
 
 6、成功失败提示框:
