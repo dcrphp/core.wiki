@@ -45,8 +45,7 @@
     <div class='Huialert Huialert-info'><i class='Hui-iconfont'>&#xe6a6;</i>本如果是系统自带不让操作</div>  
 
 3、弹出输入框:  
-```
-　　layer.open({
+```layer.open({
 　　　　id:1,
 　　　　type: 1,
 　　　　title:'请输入问题',
@@ -67,8 +66,7 @@
 　　});
 ```
 4、确认后操作:  
-```
-　　layer.confirm('确定要安装吗？', function (index) {
+```layer.confirm('确定要安装吗？', function (index) {
 　　　　$.ajax({
 　　　　　　type: 'POST',
 　　　　　　url: '/admin/tools/plugin-install-ajax',
@@ -88,7 +86,7 @@
 　　　　});
 　　});
 ```
-5、ajax提交:
+5、ajax提交:  
 ajax(url, data, method, success_callback, failed_callback, error_callback)  
 其中method默认值是POST,success_callback,failed_callback,error_callback都有默认的处理function  
 
