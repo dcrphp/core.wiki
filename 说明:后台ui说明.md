@@ -1,7 +1,9 @@
 命名方式是用linux c方式，即age_min,user_age这样的  
 
 1、表单ajax提交:  
-```<form action="/admin/user/add-role-ajax" method="post" class="form form-horizontal" id="form">```  
+```
+<form action="/admin/user/add-role-ajax" method="post" class="form form-horizontal" id="form">
+```  
 则js为:  
 ```<script type="text/javascript">
     $(function () {
@@ -114,4 +116,6 @@ ajax(url, data, method, success_callback, failed_callback, error_callback)
                     }
 ```
 7、弹出指定url的窗体  
-open_iframe('添加角色','/admin/user/add-role-view','500px','300px')
+open_iframe('添加角色','/admin/user/add-role-view','500px','300px')  
+
+8、日期控制必加:autocomplete="off"
