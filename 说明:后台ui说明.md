@@ -118,4 +118,9 @@ ajax(url, data, method, success_callback, failed_callback, error_callback)
 7、弹出指定url的窗体  
 open_iframe('添加角色','/admin/user/add-role-view','500px','300px')  
 
-8、日期控制必加:autocomplete="off"
+8、日期控制必加:autocomplete="off"  
+
+9、弹出iframe:  
+```
+open_iframe('添加/编辑产品','/admin/model/edit-view/{{model_name}}/add','95%','95%')
+```
