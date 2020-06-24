@@ -42,7 +42,7 @@
 </script>```
 
 2、提示说明:  
-<div class='Huialert Huialert-info'><i class='Hui-iconfont'>&#xe6a6;</i>本如果是系统自带不让操作</div>  
+    <div class='Huialert Huialert-info'><i class='Hui-iconfont'>&#xe6a6;</i>本如果是系统自带不让操作</div>  
 
 3、弹出输入框:  
 ```
@@ -107,20 +107,17 @@ ajax(url, data, method, success_callback, failed_callback, error_callback)
 
 6、成功失败提示框:
 ```
-                    if( result.ack )
-                    {
-                        $(obj).parents("tr").remove();
-                        layer.msg('已删除!', {icon: 1, time: 1000});
-                    }else{
-                        layer.alert(result.msg, {icon: 2, time: 3000});
-                    }
+    if( result.ack )
+    {
+        $(obj).parents("tr").remove();
+        layer.msg('已删除!', {icon: 1, time: 1000});
+    }else{
+        layer.alert(result.msg, {icon: 2, time: 3000});
+    }
 ```
 7、弹出指定url的窗体  
-open_iframe('添加角色','/admin/user/add-role-view','500px','300px')  
+```
+    open_iframe('添加角色','/admin/user/add-role-view','500px','300px')  
+```
 
 8、日期控制必加:autocomplete="off"  
-
-9、弹出iframe:  
-```
-open_iframe('添加/编辑产品','/admin/model/edit-view/{{model_name}}/add','95%','95%')
-```
