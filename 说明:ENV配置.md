@@ -1,4 +1,5 @@
-主要是针对根目录下.evn的配置说明  
+针对根目录下.evn的配置说明  
+以下如果有涉及到路径(比如FILE_LOG_PATH等)，都是默认会加上public目录  
 ```
 //数据库配置项
 DB_TYPE = "mysql" //数据库类型
@@ -17,7 +18,7 @@ session_life_time  //session有效期
 
 //cache配置项
 CACHE_ENABLE //启用cache
-CACHE_DRIVER  //cahce介质
+CACHE_DRIVER  //cahce介质 支持的介质可以看config/cache.php里的键值
 
 MEMCACHE_CACHE_HOST
 MEMCACHE_CACHE_PORT
@@ -45,7 +46,7 @@ SQLITE_CACHE_DATABASE
 
 //log配置项
 LOG_CHANNEL  //log频道 频道名 一般定义为系统名
-LOG_DRIVER  //@log注解或手动记录应用的日志
+LOG_DRIVER  //@log注解或手动记录应用的日志  支持的介质可以看config/log.php里的键值
 LOG_DRIVER_ERROR  //系统捕获的error日志
 
 FILE_LOG_PATH //日志文件路径
