@@ -16,3 +16,5 @@ msg=;//错误原因
 如果想添加自定义API，请在app\Api下添加controller，添加好后，在后台点击[系统工具/API/API文档]，更新文档，可以点击查看。  
 
 API文档的地址是:ip/api/dist  
+
+API文档中可以直接测试API接口  
