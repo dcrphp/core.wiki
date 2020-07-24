@@ -18,3 +18,7 @@ msg=;//错误原因
 API文档的地址是:ip/api/dist  
 
 API文档中可以直接测试API接口  
+
+这里特别提一个通用且强大的api(以最新文档为准):  
+ip/api/data/get-data:  
+这个api有table,where,field,order四个参数，你可以通过这个api获取任意表的数据，但前提是在[系统工具/API/Data权限]配置好对表及字段的读取权限  
