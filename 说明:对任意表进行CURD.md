@@ -20,3 +20,7 @@ array( 'url' => '/admin/tools/table-edit-list-view/zq_user_mobile', 'title' => '
 
 附:  
 数据类型:支持的类型有:string(单文本),text(多行文本),select,radio,checkbox
+
+## 零代码添加管理:  
+1、在插件中使用数据库管理新建表(插件请看[说明:插件])  
+2、通过案例3制作单表  
