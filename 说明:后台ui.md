@@ -118,3 +118,4 @@ ajax(url, data, method, success_callback, failed_callback, error_callback)
 ```
 
 8、日期控制必加:autocomplete="off"  
+9、菜单单击消失:修改admin/view/index/index.php下的$(".nav-dcr").on("click"..  
