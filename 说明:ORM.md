@@ -2,8 +2,12 @@
 默认的entity在 config.entity_dir配置下  
 
 ## 通过数据库生成entity(下面的app\Model\Entity为你配置的config.entity_dir):  
-vendor\bin\doctrine orm:convert-mapping annotation . --from-database --force --namespace=app\Model\Entity\    
-vendor\bin\doctrine orm:generate-entities . --no-backup    
+### Windows如下:  
+vendor\bin\doctrine orm:convert-mapping annotation . --from-database --force --namespace=app\Model\Entity\  
+vendor\bin\doctrine orm:generate-entities . --no-backup  
+### MAC如下:  
+./vendor/bin/doctrine orm:convert-mapping annotation . --from-database --force --namespace=app\\Model\\Entity\\  
+./vendor/bin/doctrine orm:generate-entities . --no-backup  
 
 ## 使用方法:  
 ### 获取一个entity:  
