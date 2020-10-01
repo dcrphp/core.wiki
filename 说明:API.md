@@ -14,7 +14,7 @@ msg=;//错误原因
 1002:返回有异常  
 
 添加自定义API，请在app\Api下添加Controller。  
-NOTICE:
+NOTICE:  
 1、DCRPHP通过注解生成文档，请参考现成的Controller给function添加注解。  
 2、注解里path的定义请为:api/ControllerClass名/function名  
 3、添加好后，在后台点击[系统工具/API/API文档]，更新文档，点击查看可以看文档、查看调用方式、在线测试。  
