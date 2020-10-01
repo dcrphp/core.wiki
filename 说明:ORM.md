@@ -6,7 +6,7 @@
 vendor\bin\doctrine orm:convert-mapping annotation . --from-database --force --namespace=app\Model\Entity\  
 vendor\bin\doctrine orm:generate-entities . --no-backup  
 ### MAC如下:  
-./vendor/bin/doctrine orm:convert-mapping annotation . --from-database --force --namespace=app\\Model\\Entity\\  
+./vendor/bin/doctrine orm:convert-mapping annotation . --from-database --force --namespace=app\\\\Model\\\\Entity\\\\  
 ./vendor/bin/doctrine orm:generate-entities . --no-backup  
 
 ## 使用方法:  
